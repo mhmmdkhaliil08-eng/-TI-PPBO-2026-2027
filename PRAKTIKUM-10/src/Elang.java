@@ -1,0 +1,14 @@
+public class Elang extends Hewan
+ implements BisaTerbang{
+    public Elang(String nama){
+        super("Elang");
+    }
+    @Override
+    public void bersuara(){
+        System.out.println(nama+" : kriiik!");
+    }
+    @Override
+    public void terbang(){
+        System.out.println(nama+" : terbang tinggi di angkasa");
+    }
+}
